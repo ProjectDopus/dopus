@@ -38,7 +38,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import paths as P
 import stats as ST
-from analyze import MIN_MODEL_N
+from analyze import MIN_MODEL_N, H2H_MIN_N
 from export import dictionary_vocab, guard, git_stamp
 
 WEB_DIR = os.path.normpath(os.path.join(P.ROOT, "..", "Dopus-web"))
@@ -189,7 +189,7 @@ def build():
     by_month = defaultdict(list)
     for model, months in mm.items():
         for m, v in months.items():
-            if v["messages"] >= 500:
+            if v["messages"] >= H2H_MIN_N:
                 by_month[m].append([short(model), v["rate"], v["messages"]])
     # Every month where two or more ranked models ran at volume, oldest first.
     # One month alone was a single draw; the claim is that the order holds in
@@ -201,11 +201,29 @@ def build():
         rows = []
         for model, months in mm.items():
             v = months.get(month)
-            if v and v["messages"] >= 500:
+            if v and v["messages"] >= H2H_MIN_N:
                 lo, hi = wilson(v["concession_msgs"], v["messages"])
                 rows.append([short(model), v["rate"], v["messages"], lo, hi])
-        out["headtohead_months"].append(
-            dict(month=month, rows=sorted(rows, key=lambda r: -r[1])))
+        rows.sort(key=lambda r: -r[1])
+        # Side by side, or a handoff inside the month? shared_days = days two
+        # of these models both ran; top_shared = share of the month's top
+        # model's messages that fall on such a day.
+        ov = a.get("month_overlap", {}).get(month, {})
+        top = next((v for k, v in ov.get("models", {}).items()
+                    if short(k) == rows[0][0]), None)
+        out["headtohead_months"].append(dict(
+            month=month, rows=rows,
+            shared_days=ov.get("shared_days"),
+            top_shared=(100.0 * top["shared_messages"] / top["messages"]
+                        if top and top["messages"] else None)))
+    # Months inside the tested span that have no tab, and the one model that
+    # ran at volume in each -- so a missing month reads as "nothing to compare",
+    # not as an omission.
+    tested = [h["month"] for h in out["headtohead_months"]]
+    out["headtohead_skipped"] = [
+        [month, by_month[month][0][0], by_month[month][0][2]]
+        for month in sorted(by_month)
+        if len(by_month[month]) == 1 and tested and tested[0] < month < tested[-1]]
     top_model = a["leaderboard"][0]["model"]
     out["top_model_monthly"] = dict(
         model=short(top_model),

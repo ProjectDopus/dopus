@@ -28,6 +28,8 @@ WHERE = ("m.has_text=1 AND m.is_sidechain=0 AND m.is_compact=0 AND m.is_meta=0 "
 
 # Models with fewer than this many messages can't carry a rate worth printing.
 MIN_MODEL_N = 1000
+H2H_MIN_N = 500     # a model's volume in one month to enter that month's test
+H2H_DAY_MIN = 20    # messages in a day for a model to count as running that day
 
 
 def pct(n, d):
@@ -220,6 +222,38 @@ def main():
         c = len(mm_msgs[(mo, m)])
         out["model_monthly"].setdefault(mo, {})[m] = dict(
             messages=n, concession_msgs=c, rate=pct(c, n))
+
+    # Did the models in a same-month test actually run side by side? A month
+    # can hold two models at volume that never met: one retired mid-month, its
+    # successor started a week later. Per month and model (only models at
+    # H2H_MIN_N in that month): its messages, and how many of them fall on a
+    # day when another such model also ran (H2H_DAY_MIN messages or more).
+    # Counts only; webdata.py turns them into the page's caveat.
+    daily = defaultdict(dict)
+    for mo, day, n in db.execute(
+            f"""SELECT m.model, substr(m.ts,1,10), COUNT(DISTINCT m.fingerprint)
+                FROM messages m JOIN files f ON m.file_id=f.file_id
+                WHERE {WHERE} AND m.side='assistant' AND m.ts IS NOT NULL
+                  AND m.model IS NOT NULL AND m.model != '' GROUP BY 1, 2"""):
+        if mo in lead_models:
+            daily[mo][day] = n
+    out["month_overlap"] = {}
+    months = sorted({mth for v in out["model_monthly"].values() for mth in v})
+    for mth in months:
+        at_vol = [mo for mo, v in out["model_monthly"].items()
+                  if v.get(mth, {}).get("messages", 0) >= H2H_MIN_N]
+        if len(at_vol) < 2:
+            continue
+        ran = {mo: {d for d, n in daily[mo].items()
+                    if d.startswith(mth) and n >= H2H_DAY_MIN} for mo in at_vol}
+        shared = {mo: {d for d in ran[mo]
+                       if any(d in ran[o] for o in at_vol if o != mo)} for mo in at_vol}
+        out["month_overlap"][mth] = dict(
+            shared_days=len(set().union(*shared.values())),
+            models={mo: dict(
+                messages=sum(n for d, n in daily[mo].items() if d.startswith(mth)),
+                shared_messages=sum(daily[mo][d] for d in shared[mo]),
+                days=len(ran[mo]), shared_days=len(shared[mo])) for mo in at_vol})
 
     # -------------------------------------- within-project control (confound)
     # Busiest single project where the top-RATED model and the highest-volume

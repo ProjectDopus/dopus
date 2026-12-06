@@ -461,6 +461,100 @@
   "claude-sonnet-4-6": 73,
   "claude-sonnet-5-5": 40
  },
+ "month_overlap": {
+  "2026-07": {
+   "models": {
+    "claude-fable-5": {
+     "days": 17,
+     "messages": 1910,
+     "shared_days": 17,
+     "shared_messages": 1843
+    },
+    "claude-opus-4-8": {
+     "days": 26,
+     "messages": 7182,
+     "shared_days": 26,
+     "shared_messages": 7169
+    },
+    "claude-opus-5": {
+     "days": 8,
+     "messages": 1909,
+     "shared_days": 8,
+     "shared_messages": 1909
+    },
+    "claude-sonnet-5": {
+     "days": 20,
+     "messages": 3477,
+     "shared_days": 18,
+     "shared_messages": 2671
+    }
+   },
+   "shared_days": 28
+  },
+  "2026-08": {
+   "models": {
+    "claude-fable-5": {
+     "days": 22,
+     "messages": 2686,
+     "shared_days": 22,
+     "shared_messages": 2646
+    },
+    "claude-opus-4-8": {
+     "days": 15,
+     "messages": 1008,
+     "shared_days": 15,
+     "shared_messages": 976
+    },
+    "claude-opus-5": {
+     "days": 27,
+     "messages": 6612,
+     "shared_days": 23,
+     "shared_messages": 6091
+    },
+    "claude-sonnet-5": {
+     "days": 6,
+     "messages": 561,
+     "shared_days": 6,
+     "shared_messages": 495
+    }
+   },
+   "shared_days": 26
+  },
+  "2026-09": {
+   "models": {
+    "claude-opus-5": {
+     "days": 14,
+     "messages": 1509,
+     "shared_days": 2,
+     "shared_messages": 74
+    },
+    "claude-opus-5-5": {
+     "days": 8,
+     "messages": 2253,
+     "shared_days": 2,
+     "shared_messages": 221
+    }
+   },
+   "shared_days": 2
+  },
+  "2026-11": {
+   "models": {
+    "claude-fable-5-2": {
+     "days": 17,
+     "messages": 2052,
+     "shared_days": 17,
+     "shared_messages": 2049
+    },
+    "claude-opus-5-5": {
+     "days": 30,
+     "messages": 8835,
+     "shared_days": 17,
+     "shared_messages": 4404
+    }
+   },
+   "shared_days": 17
+  }
+ },
  "monthly": [
   {
    "ci": [

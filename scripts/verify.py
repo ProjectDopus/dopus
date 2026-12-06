@@ -299,9 +299,10 @@ def main():
              "leaderboard CIs now overlap"),
             # (the lede's "roughly N x the runner-up" is derived on the page from
             # the two top rates, so no ratio is pinned any more)
-            ("the runner-up's interval clears some of the models below it and not others",
-             any(lead[1]["ci"][0] > d["ci"][1] for d in tail)
-             and any(lead[1]["ci"][0] <= d["ci"][1] for d in tail), ""),
+            # (how the runner-up stands against the models below it -- clears
+            # none, some or all of them -- is derived on the page from the
+            # intervals, and so is which models the "unresolved" list names; the
+            # edge it sits on has flipped between syncs, so it is not pinned)
             ("the models below the runner-up are unresolved (CIs overlap)",
              len(tail) >= 2 and tail_overlap, ""),
             ("the top model and the runner-up never share a same-month test",
