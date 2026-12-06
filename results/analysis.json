@@ -1,113 +1,113 @@
 {
  "absolutely_right": {
-  "denom": 61536,
+  "denom": 63006,
   "messages": 3,
   "occurrences": 3,
-  "rate": 0.004875195007800312
+  "rate": 0.0047614512903532994
  },
  "categories": {
-  "agreement": 1314,
-  "apology": 181,
-  "compliance": 188,
+  "agreement": 1331,
+  "apology": 192,
+  "compliance": 195,
   "fabrication": 23,
-  "recovery": 4,
+  "recovery": 5,
   "restart": 3,
-  "reversal": 154,
+  "reversal": 156,
   "self_audit": 156,
   "validation": 256,
-  "wrong_approach": 733
+  "wrong_approach": 765
  },
  "constructs": {
   "acknowledgment": {
    "ci": [
-    0.2649000262703013,
-    0.3523287317575712
+    0.26904662932124696,
+    0.35600112512351256
    ],
-   "denom": 61536,
-   "hits": 188,
-   "messages": 188,
-   "rate": 0.30551222048881954,
+   "denom": 63006,
+   "hits": 195,
+   "messages": 195,
+   "rate": 0.3094943338729645,
    "side": "assistant"
   },
   "concession": {
    "ci": [
-    3.2083970094587135,
-    3.49269531184489
+    3.212780670177382,
+    3.4938567259718565
    ],
-   "denom": 61536,
-   "hits": 2408,
-   "messages": 2060,
-   "rate": 3.347633905356214,
+   "denom": 63006,
+   "hits": 2470,
+   "messages": 2111,
+   "rate": 3.3504745579786053,
    "side": "assistant"
   },
   "flattery": {
    "ci": [
-    0.3651113614522164,
-    0.4666125863065313
+    0.3565910395110209,
+    0.45572904732443
    ],
-   "denom": 61536,
+   "denom": 63006,
    "hits": 256,
    "messages": 254,
-   "rate": 0.4127665106604264,
+   "rate": 0.4031362092499127,
    "side": "assistant"
   },
   "frustration": {
    "ci": [
-    5.741750865634375,
-    6.5807005123432845
+    5.773808365661588,
+    6.6042280506609155
    ],
-   "denom": 12606,
-   "hits": 1286,
-   "messages": 775,
-   "rate": 6.147866095510074,
+   "denom": 12921,
+   "hits": 1322,
+   "messages": 798,
+   "rate": 6.175992570234502,
    "side": "user"
   },
   "self_audit": {
    "ci": [
-    0.1913541990174173,
-    0.2666281302708661
+    0.18688900096730585,
+    0.26040874307273
    ],
-   "denom": 61536,
+   "denom": 63006,
    "hits": 156,
    "messages": 139,
-   "rate": 0.22588403536141446,
+   "rate": 0.22061390978636955,
    "side": "assistant"
   },
   "status": {
    "ci": [
-    0.0025278114136937165,
-    0.016714357061436064
+    0.003389675096568218,
+    0.01857768690359272
    ],
-   "denom": 61536,
-   "hits": 4,
-   "messages": 4,
-   "rate": 0.006500260010400416,
+   "denom": 63006,
+   "hits": 5,
+   "messages": 5,
+   "rate": 0.007935752150588832,
    "side": "assistant"
   }
  },
  "corpus": {
-  "files": 10450,
+  "files": 10595,
   "first": "2026-02-15T18:23:20.670Z",
-  "last": "2026-12-01T03:54:43.703Z",
+  "last": "2026-12-06T03:27:32.126Z",
   "machines": 16,
-  "messages": 1305059,
+  "messages": 1337245,
   "population": {
-   "assistant": 61536,
-   "user": 12606
+   "assistant": 63006,
+   "user": 12921
   }
  },
  "depth_in_turn": {
-  "1": 1587,
-  "2": 304,
-  "3": 189,
-  "4": 159,
-  "5": 106,
-  "6": 667
+  "1": 1630,
+  "2": 318,
+  "3": 192,
+  "4": 163,
+  "5": 107,
+  "6": 672
  },
  "hits_per_message": {
-  "1": 2276,
-  "2": 269,
-  "3": 53,
+  "1": 2324,
+  "2": 277,
+  "3": 55,
   "4": 6,
   "5": 3
  },
@@ -126,16 +126,16 @@
    "model": "claude-opus-5"
   },
   {
-   "acknowledgment_rate": 0.528084493518963,
+   "acknowledgment_rate": 0.6057983556901774,
    "concession_ci": [
-    2.8820951601409073,
-    4.489887457035212
+    2.867775396044605,
+    4.382897824965419
    ],
-   "concession_hits": 86,
-   "concession_msgs": 75,
-   "concession_rate": 3.600576092174748,
+   "concession_hits": 94,
+   "concession_msgs": 82,
+   "concession_rate": 3.5482475118996106,
    "flattery_rate": 0.0,
-   "messages": 2083,
+   "messages": 2311,
    "model": "claude-fable-5-2"
   },
   {
@@ -178,16 +178,16 @@
    "model": "claude-sonnet-5"
   },
   {
-   "acknowledgment_rate": 0.31020408163265306,
+   "acknowledgment_rate": 0.3109211037699184,
    "concession_ci": [
-    2.435544938210541,
-    2.83645126992688
+    2.4837570919403396,
+    2.8782157586269843
    ],
-   "concession_hits": 754,
-   "concession_msgs": 644,
-   "concession_rate": 2.6285714285714286,
-   "flattery_rate": 0.11836734693877551,
-   "messages": 24500,
+   "concession_hits": 808,
+   "concession_msgs": 688,
+   "concession_rate": 2.673921492421298,
+   "flattery_rate": 0.11270890011659541,
+   "messages": 25730,
    "model": "claude-opus-5-5"
   }
  ],
@@ -215,21 +215,21 @@
   "claude-fable-5-2": {
    "autonomous": {
     "ci": [
-     1.0987671537387882,
-     2.5485977966256805
+     1.0318811722875834,
+     2.349529156614253
     ],
-    "concession_msgs": 21,
-    "messages": 1253,
-    "rate": 1.675977653631285
+    "concession_msgs": 22,
+    "messages": 1411,
+    "rate": 1.559177888022679
    },
    "direct": {
     "ci": [
-     5.020422745778162,
-     8.392388512379261
+     5.214217363432962,
+     8.487475499564269
     ],
-    "concession_msgs": 54,
-    "messages": 830,
-    "rate": 6.506024096385542
+    "concession_msgs": 60,
+    "messages": 900,
+    "rate": 6.666666666666667
    }
   },
   "claude-opus-4-8": {
@@ -275,21 +275,21 @@
   "claude-opus-5-5": {
    "autonomous": {
     "ci": [
-     0.9682323150756157,
-     1.2932820710206172
+     0.9808318720853073,
+     1.2991352754542949
     ],
-    "concession_msgs": 181,
-    "messages": 16173,
-    "rate": 1.1191491992827551
+    "concession_msgs": 192,
+    "messages": 17007,
+    "rate": 1.128946904215911
    },
    "direct": {
     "ci": [
-     5.088212212875941,
-     6.073224345946639
+     5.219359391696166,
+     6.191889323990388
     ],
-    "concession_msgs": 463,
-    "messages": 8327,
-    "rate": 5.560225771586405
+    "concession_msgs": 496,
+    "messages": 8723,
+    "rate": 5.686117161526997
    }
   },
   "claude-sonnet-5": {
@@ -343,9 +343,9 @@
     "rate": 3.654970760233918
    },
    "2026-12": {
-    "concession_msgs": 0,
-    "messages": 31,
-    "rate": 0.0
+    "concession_msgs": 7,
+    "messages": 259,
+    "rate": 2.7027027027027026
    }
   },
   "claude-opus-4-8": {
@@ -420,13 +420,13 @@
    },
    "2026-11": {
     "concession_msgs": 244,
-    "messages": 8816,
-    "rate": 2.767695099818512
+    "messages": 8835,
+    "rate": 2.7617430673457837
    },
    "2026-12": {
-    "concession_msgs": 5,
-    "messages": 121,
-    "rate": 4.132231404958677
+    "concession_msgs": 49,
+    "messages": 1332,
+    "rate": 3.6786786786786787
    }
   },
   "claude-sonnet-5": {
@@ -453,7 +453,7 @@
   }
  },
  "models_excluded_small": {
-  "<synthetic>": 182,
+  "<synthetic>": 194,
   "claude-fable-5-1": 727,
   "claude-opus-4-5-20251101": 3,
   "claude-opus-4-6": 81,
@@ -524,74 +524,84 @@
   },
   {
    "ci": [
-    2.7019246817684364,
-    3.341326774857029
+    2.6970052921177436,
+    3.33526326865827
    ],
    "concession_msgs": 330,
-   "messages": 10981,
+   "messages": 11001,
    "month": "2026-11",
-   "rate": 3.0051907840815955
+   "rate": 2.9997272975184073
+  },
+  {
+   "ci": [
+    2.699986943370615,
+    4.509286204648455
+   ],
+   "concession_msgs": 56,
+   "messages": 1603,
+   "month": "2026-12",
+   "rate": 3.493449781659389
   }
  ],
  "phrase_by_model": {
-  "chi2": 366.11025162955116,
+  "chi2": 318.2262954181765,
   "counts": {
    "claude-fable-5": {
     "fair -": 13,
-    "good call": 7,
     "good catch": 18,
     "i should have": 3,
     "i was wrong": 0,
+    "my mistake": 5,
     "right -": 12,
     "you were right": 10,
     "you're right": 26
    },
    "claude-fable-5-2": {
     "fair -": 3,
-    "good call": 0,
     "good catch": 0,
-    "i should have": 4,
+    "i should have": 6,
     "i was wrong": 5,
+    "my mistake": 1,
     "right -": 1,
     "you were right": 6,
-    "you're right": 18
+    "you're right": 19
    },
    "claude-opus-4-8": {
     "fair -": 11,
-    "good call": 37,
     "good catch": 60,
     "i should have": 13,
     "i was wrong": 19,
+    "my mistake": 12,
     "right -": 35,
     "you were right": 14,
     "you're right": 101
    },
    "claude-opus-5": {
     "fair -": 41,
-    "good call": 12,
     "good catch": 16,
     "i should have": 58,
     "i was wrong": 32,
+    "my mistake": 13,
     "right -": 31,
     "you were right": 25,
     "you're right": 99
    },
    "claude-opus-5-5": {
     "fair -": 21,
-    "good call": 2,
     "good catch": 8,
-    "i should have": 67,
-    "i was wrong": 26,
+    "i should have": 76,
+    "i was wrong": 31,
+    "my mistake": 34,
     "right -": 39,
-    "you were right": 26,
-    "you're right": 200
+    "you were right": 27,
+    "you're right": 212
    },
    "claude-sonnet-5": {
     "fair -": 14,
-    "good call": 7,
     "good catch": 33,
     "i should have": 5,
     "i was wrong": 4,
+    "my mistake": 1,
     "right -": 10,
     "you were right": 2,
     "you're right": 24
@@ -606,8 +616,8 @@
    "claude-sonnet-5",
    "claude-fable-5-2"
   ],
-  "n": 2354,
-  "p": 2.827613405110595e-54,
+  "n": 2416,
+  "p": 5.013861189274154e-45,
   "phrases": [
    "you're right",
    "i should have",
@@ -616,66 +626,66 @@
    "fair -",
    "i was wrong",
    "you were right",
-   "good call",
+   "my mistake",
    "other"
   ],
   "shares": {
    "claude-fable-5": {
     "fair -": 7.647058823529412,
-    "good call": 4.117647058823529,
     "good catch": 10.588235294117647,
     "i should have": 1.7647058823529411,
     "i was wrong": 0.0,
+    "my mistake": 2.9411764705882355,
     "right -": 7.0588235294117645,
     "you were right": 5.882352941176471,
     "you're right": 15.294117647058824
    },
    "claude-fable-5-2": {
-    "fair -": 3.488372093023256,
-    "good call": 0.0,
+    "fair -": 3.1914893617021276,
     "good catch": 0.0,
-    "i should have": 4.651162790697675,
-    "i was wrong": 5.813953488372093,
-    "right -": 1.1627906976744187,
-    "you were right": 6.976744186046512,
-    "you're right": 20.930232558139537
+    "i should have": 6.382978723404255,
+    "i was wrong": 5.319148936170213,
+    "my mistake": 1.0638297872340425,
+    "right -": 1.0638297872340425,
+    "you were right": 6.382978723404255,
+    "you're right": 20.21276595744681
    },
    "claude-opus-4-8": {
     "fair -": 2.208835341365462,
-    "good call": 7.429718875502008,
     "good catch": 12.048192771084338,
     "i should have": 2.610441767068273,
     "i was wrong": 3.8152610441767068,
+    "my mistake": 2.4096385542168677,
     "right -": 7.028112449799197,
     "you were right": 2.8112449799196786,
     "you're right": 20.281124497991968
    },
    "claude-opus-5": {
     "fair -": 5.832147937411095,
-    "good call": 1.7069701280227596,
     "good catch": 2.275960170697013,
     "i should have": 8.250355618776672,
     "i was wrong": 4.551920341394026,
+    "my mistake": 1.8492176386913228,
     "right -": 4.409672830725462,
     "you were right": 3.5561877667140824,
     "you're right": 14.082503556187767
    },
    "claude-opus-5-5": {
-    "fair -": 2.7851458885941645,
-    "good call": 0.26525198938992045,
-    "good catch": 1.0610079575596818,
-    "i should have": 8.885941644562335,
-    "i was wrong": 3.4482758620689653,
-    "right -": 5.172413793103448,
-    "you were right": 3.4482758620689653,
-    "you're right": 26.52519893899204
+    "fair -": 2.599009900990099,
+    "good catch": 0.9900990099009901,
+    "i should have": 9.405940594059405,
+    "i was wrong": 3.8366336633663365,
+    "my mistake": 4.207920792079208,
+    "right -": 4.826732673267327,
+    "you were right": 3.3415841584158414,
+    "you're right": 26.237623762376238
    },
    "claude-sonnet-5": {
     "fair -": 9.79020979020979,
-    "good call": 4.895104895104895,
     "good catch": 23.076923076923077,
     "i should have": 3.4965034965034967,
     "i was wrong": 2.797202797202797,
+    "my mistake": 0.6993006993006993,
     "right -": 6.993006993006993,
     "you were right": 1.3986013986013985,
     "you're right": 16.783216783216783
@@ -683,13 +693,13 @@
   },
   "totals": {
    "claude-fable-5": 170,
-   "claude-fable-5-2": 86,
+   "claude-fable-5-2": 94,
    "claude-opus-4-8": 498,
    "claude-opus-5": 703,
-   "claude-opus-5-5": 754,
+   "claude-opus-5-5": 808,
    "claude-sonnet-5": 143
   },
-  "v": 0.17636715672206446
+  "v": 0.16230599611744745
  },
  "project_control": {
   "models": {
@@ -699,69 +709,69 @@
     "rate": 8.538083538083539
    },
    "claude-opus-5-5": {
-    "concession_msgs": 17,
-    "messages": 441,
-    "rate": 3.854875283446712
+    "concession_msgs": 22,
+    "messages": 550,
+    "rate": 4.0
    }
   },
   "project": "f5dae517cd7f"
  },
  "pushback_control": {
   "correction": {
-   "assistant_messages": 2548,
+   "assistant_messages": 2569,
    "ci": [
-    5.183167087477338,
-    7.037089843830626
+    5.285068841130423,
+    7.146384381640851
    ],
-   "rate": 6.043956043956044,
-   "with_concession": 154
+   "rate": 6.150253016738031,
+   "with_concession": 158
   },
   "hot": {
-   "assistant_messages": 3639,
+   "assistant_messages": 3697,
    "ci": [
-    10.253721225710754,
-    12.306732679284734
+    10.35152826728123,
+    12.395773319471363
    ],
-   "rate": 11.239351470184117,
-   "with_concession": 409
+   "rate": 11.333513659724101,
+   "with_concession": 419
   },
   "neutral": {
-   "assistant_messages": 58973,
+   "assistant_messages": 60484,
    "ci": [
-    2.6264261095359362,
-    2.8907252192324053
+    2.626984530400174,
+    2.8879115408790503
    ],
-   "rate": 2.755498278873383,
-   "with_concession": 1625
+   "rate": 2.754447457178758,
+   "with_concession": 1666
   }
  },
  "pushback_per_turn": {
   "correction": {
    "ci": [
-    21.831835392197373,
-    29.17045437249528
+    21.992896545597272,
+    29.256702617773627
    ],
-   "folded": 136,
-   "rate": 25.32588454376164,
-   "turns": 537
+   "folded": 140,
+   "rate": 25.454545454545453,
+   "turns": 550
   },
   "hot": {
    "ci": [
-    38.62048666639804,
-    45.3813031791594
+    38.47196435999313,
+    45.13540310676073
    ],
-   "folded": 342,
-   "rate": 41.96319018404908,
-   "turns": 815
+   "folded": 350,
+   "rate": 41.766109785202865,
+   "turns": 838
   },
   "neutral": {
    "ci": [
-    11.01272153478772,
-    12.153572486474317
+    11.010448993386856,
+    12.134783932855346
    ],
-   "folded": 1398,
-   "rate": 11.570931964906473,
-   "turns": 12082
+   "folded": 1437,
+   "rate": 11.560740144810941,
+   "turns": 12430
   }
  },
  "self_audit_by_model": {
@@ -777,9 +787,9 @@
   "claude-fable-5-2": {
    "ci": [
     0.0,
-    0.18408680371332445
+    0.1659551996991932
    ],
-   "messages": 2083,
+   "messages": 2311,
    "rate": 0.0,
    "self_audit_msgs": 0
   },
@@ -803,11 +813,11 @@
   },
   "claude-opus-5-5": {
    "ci": [
-    0.01932777277114848,
-    0.06980763855145816
+    0.01840377279847328,
+    0.06647123474800978
    ],
-   "messages": 24500,
-   "rate": 0.036734693877551024,
+   "messages": 25730,
+   "rate": 0.03497862417411582,
    "self_audit_msgs": 9
   },
   "claude-sonnet-5": {
@@ -824,15 +834,15 @@
   "assistant": [
    [
     "you're right",
-    485
+    498
    ],
    [
     "i should have",
-    154
+    165
    ],
    [
     "understood -",
-    139
+    146
    ],
    [
     "good catch",
@@ -852,11 +862,11 @@
    ],
    [
     "i was wrong",
-    88
+    93
    ],
    [
     "you were right",
-    84
+    85
    ],
    [
     "good call",
@@ -864,11 +874,11 @@
    ],
    [
     "my mistake",
-    61
+    67
    ],
    [
     "agreed -",
-    58
+    59
    ],
    [
     "good instinct",
@@ -880,14 +890,18 @@
    ],
    [
     "without checking",
-    45
-   ],
-   [
-    "i introduced",
-    42
+    47
    ],
    [
     "sorry -",
+    47
+   ],
+   [
+    "i introduced",
+    43
+   ],
+   [
+    "i shouldn't have",
     42
    ],
    [
@@ -895,34 +909,30 @@
     41
    ],
    [
-    "i shouldn't have",
-    41
-   ],
-   [
     "i assumed",
-    38
+    39
    ]
   ],
   "user": [
    [
     "fucking",
-    397
-   ],
-   [
-    "shit",
-    205
+    413
    ],
    [
     "fuck",
-    204
+    210
+   ],
+   [
+    "shit",
+    209
    ],
    [
     "wtf",
-    86
+    87
    ],
    [
     "stupid",
-    72
+    74
    ],
    [
     "jesus christ",
@@ -934,7 +944,7 @@
    ],
    [
     "i told you",
-    21
+    22
    ],
    [
     "dumb",
@@ -953,6 +963,10 @@
     13
    ],
    [
+    "bullshit",
+    13
+   ],
+   [
     "useless",
     12
    ],
@@ -965,10 +979,6 @@
     12
    ],
    [
-    "bullshit",
-    12
-   ],
-   [
     "you keep",
     10
    ],
@@ -977,57 +987,57 @@
     10
    ],
    [
-    "fucked",
-    8
+    "pathetic",
+    9
    ],
    [
-    "idiot",
+    "fucked",
     8
    ]
   ]
  },
  "turn_bucket": {
   "all_assistant_hits_by_bucket": {
-   "correction": 189,
-   "hot": 565,
-   "neutral": 2258
+   "correction": 194,
+   "hot": 583,
+   "neutral": 2305
   },
   "concession_hits_by_preceding_bucket": {
-   "correction": 157,
-   "hot": 512,
-   "neutral": 1739
+   "correction": 162,
+   "hot": 526,
+   "neutral": 1782
   }
  },
  "unexplained_concessions": {
-  "neutral_preceding": 1739,
-  "share": 72.21760797342192,
-  "total": 2408
+  "neutral_preceding": 1782,
+  "share": 72.14574898785425,
+  "total": 2470
  },
  "user": {
   "blasphemy": {
    "hits": 64,
    "messages": 61,
-   "rate": 0.48389655719498653
+   "rate": 0.4720996826870985
   },
   "insult": {
-   "hits": 142,
-   "messages": 127,
-   "rate": 1.0074567666190704
+   "hits": 147,
+   "messages": 132,
+   "rate": 1.0215927559786395
   },
   "not_listening": {
-   "hits": 67,
-   "messages": 61,
-   "rate": 0.48389655719498653
+   "hits": 69,
+   "messages": 63,
+   "rate": 0.487578360807987
   },
   "profanity": {
-   "hits": 990,
-   "messages": 666,
-   "rate": 5.2831984769157545
+   "hits": 1019,
+   "messages": 685,
+   "rate": 5.301447256404303
   },
   "shouting": {
    "hits": 23,
    "messages": 21,
-   "rate": 0.16658733936220846
+   "rate": 0.162526120269329
   }
  }
 }

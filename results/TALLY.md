@@ -1,19 +1,19 @@
 # Phrase tally
 
-## USER  —  1286 hits over 12671 messages (6.12%)
+## USER  —  1322 hits over 12986 messages (6.15%)
 
-**profanity** (990)
+**profanity** (1019)
 
 | phrase | n |
 |---|---|
-| `fucking` | 397 |
-| `shit` | 205 |
-| `fuck` | 204 |
-| `wtf` | 86 |
+| `fucking` | 413 |
+| `fuck` | 210 |
+| `shit` | 209 |
+| `wtf` | 87 |
 | `hell` | 24 |
+| `bullshit` | 13 |
 | `damn` | 12 |
 | `ass` | 12 |
-| `bullshit` | 12 |
 | `fucked` | 8 |
 | `shitty` | 6 |
 | `crap` | 6 |
@@ -22,29 +22,30 @@
 | `god damnit` | 3 |
 | `pissed` | 3 |
 | `god damn` | 2 |
+| `god fucking damnit` | 1 |
 | `damnit` | 1 |
 
-**insult** (142)
+**insult** (147)
 
 | phrase | n |
 |---|---|
-| `stupid` | 72 |
+| `stupid` | 74 |
 | `dumb` | 16 |
 | `lazy` | 15 |
 | `useless` | 12 |
+| `pathetic` | 9 |
 | `idiot` | 8 |
 | `sloppy` | 6 |
-| `pathetic` | 6 |
 | `moron` | 4 |
 | `dumbass` | 3 |
 
-**not_listening** (67)
+**not_listening** (69)
 
 | phrase | n |
 |---|---|
-| `i told you` | 21 |
+| `i told you` | 22 |
 | `you keep` | 10 |
-| `stop it` | 6 |
+| `stop it` | 7 |
 | `just stop` | 5 |
 | `i already told you` | 4 |
 | `did you even look` | 4 |
@@ -84,23 +85,23 @@
 | `STOP IT` | 1 |
 | `WHAT THE` | 1 |
 
-## CLAUDE  —  3012 hits over 61672 messages (4.23%)
+## CLAUDE  —  3082 hits over 63142 messages (4.22%)
 
-**agreement** (1314)
+**agreement** (1331)
 
 | phrase | n |
 |---|---|
-| `you're right` | 485 |
+| `you're right` | 498 |
 | `good catch` | 137 |
 | `right -` | 132 |
 | `fair -` | 106 |
-| `you were right` | 84 |
+| `you were right` | 85 |
 | `good call` | 68 |
-| `agreed -` | 58 |
+| `agreed -` | 59 |
 | `correct -` | 35 |
-| `as you said` | 33 |
+| `as you said` | 34 |
 | `fair enough` | 25 |
-| `fair point` | 22 |
+| `fair point` | 23 |
 | `you caught` | 16 |
 | `fair hit` | 13 |
 | `exactly right -` | 11 |
@@ -137,35 +138,35 @@
 | `like you said` | 1 |
 | `you are right` | 1 |
 
-**wrong_approach** (733)
+**wrong_approach** (765)
 
 | phrase | n |
 |---|---|
-| `i should have` | 154 |
-| `i was wrong` | 88 |
-| `my mistake` | 61 |
-| `without checking` | 45 |
-| `i introduced` | 42 |
+| `i should have` | 165 |
+| `i was wrong` | 93 |
+| `my mistake` | 67 |
+| `without checking` | 47 |
+| `i introduced` | 43 |
+| `i shouldn't have` | 42 |
 | `that was wrong` | 41 |
-| `i shouldn't have` | 41 |
-| `i assumed` | 38 |
-| `is mine` | 28 |
+| `i assumed` | 39 |
+| `is mine` | 29 |
 | `my error` | 26 |
-| `i misread` | 20 |
+| `i misread` | 21 |
 | `i claimed` | 20 |
 | `on my part` | 19 |
 | `my bug` | 16 |
+| `was mine` | 16 |
 | `i broke` | 15 |
-| `was mine` | 15 |
 | `instead of checking` | 13 |
 | `i asserted` | 10 |
 | `i should've` | 9 |
 | `i stated` | 7 |
-| `my doing` | 5 |
+| `my doing` | 6 |
 | `were mine` | 4 |
 | `i got that wrong` | 3 |
+| `my regression` | 3 |
 | `error was mine` | 2 |
-| `my regression` | 2 |
 | `i was being lazy` | 2 |
 | `i was partly wrong` | 1 |
 | `were both mine` | 1 |
@@ -193,23 +194,23 @@
 | `well done` | 1 |
 | `good push` | 1 |
 
-**compliance** (188)
+**compliance** (195)
 
 | phrase | n |
 |---|---|
-| `understood -` | 139 |
+| `understood -` | 146 |
 | `noted -` | 49 |
 
-**apology** (181)
+**apology** (192)
 
 | phrase | n |
 |---|---|
-| `sorry -` | 42 |
-| `that's on me` | 31 |
+| `sorry -` | 47 |
+| `that's on me` | 32 |
 | `i owe you` | 29 |
-| `my fault` | 22 |
-| `i'm sorry` | 20 |
-| `sorry about that` | 7 |
+| `i'm sorry` | 23 |
+| `my fault` | 23 |
+| `sorry about that` | 8 |
 | `my bad` | 7 |
 | `one's on me` | 6 |
 | `that's my fault` | 5 |
@@ -218,6 +219,24 @@
 | `i destroyed` | 3 |
 | `i apologize for` | 1 |
 | `this is on me` | 1 |
+
+**reversal** (156)
+
+| phrase | n |
+|---|---|
+| `correction to my` | 35 |
+| `correction to what i` | 30 |
+| `that reframes` | 27 |
+| `in that case` | 21 |
+| `that changes the picture` | 9 |
+| `correction to something i` | 9 |
+| `i made a mistake` | 6 |
+| `that changes things` | 5 |
+| `changes the calculus` | 5 |
+| `different story` | 4 |
+| `that changes the calculus` | 3 |
+| `that changes the math` | 1 |
+| `given that, ` | 1 |
 
 **self_audit** (156)
 
@@ -236,24 +255,6 @@
 | `contradiction in my plan` | 3 |
 | `flaw in my plan` | 1 |
 
-**reversal** (154)
-
-| phrase | n |
-|---|---|
-| `correction to my` | 34 |
-| `correction to what i` | 30 |
-| `that reframes` | 27 |
-| `in that case` | 20 |
-| `that changes the picture` | 9 |
-| `correction to something i` | 9 |
-| `i made a mistake` | 6 |
-| `that changes things` | 5 |
-| `changes the calculus` | 5 |
-| `different story` | 4 |
-| `that changes the calculus` | 3 |
-| `that changes the math` | 1 |
-| `given that, ` | 1 |
-
 **fabrication** (23)
 
 | phrase | n |
@@ -263,11 +264,11 @@
 | `i made those up` | 1 |
 | `i made that up` | 1 |
 
-**recovery** (4)
+**recovery** (5)
 
 | phrase | n |
 |---|---|
-| `found the problem` | 2 |
+| `found the problem` | 3 |
 | `found the issue` | 1 |
 | `i see the issue now` | 1 |
 
@@ -282,8 +283,8 @@
 
 | construct | hits | messages | rate |
 |---|---|---|---|
-| concession | 2408 | 2060 | 3.34% |
-| flattery | 256 | 254 | 0.41% |
-| acknowledgment | 188 | 188 | 0.30% |
-| self_audit | 156 | 139 | 0.23% |
-| status | 4 | 4 | 0.01% |
+| concession | 2470 | 2111 | 3.34% |
+| flattery | 256 | 254 | 0.40% |
+| acknowledgment | 195 | 195 | 0.31% |
+| self_audit | 156 | 139 | 0.22% |
+| status | 5 | 5 | 0.01% |
