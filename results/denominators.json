@@ -13,36 +13,36 @@
    "user": 25
   },
   "4b0743e2": {
-   "assistant": 33355,
-   "user": 6913
+   "assistant": 33996,
+   "user": 7031
   },
   "4c542d15": {
    "assistant": 133,
    "user": 62
   },
   "4f0a8fe4": {
-   "assistant": 15021,
-   "user": 2430
+   "assistant": 15342,
+   "user": 2490
   },
   "5c1dd88a": {
    "assistant": 15,
    "user": 4
   },
   "6e197c17": {
-   "assistant": 141,
-   "user": 73
+   "assistant": 151,
+   "user": 79
   },
   "7224693b": {
-   "assistant": 3135,
-   "user": 914
+   "assistant": 4266,
+   "user": 1099
   },
   "8f069b6c": {
    "assistant": 1058,
    "user": 174
   },
   "9096d07d": {
-   "assistant": 368,
-   "user": 92
+   "assistant": 399,
+   "user": 105
   },
   "a1183501": {
    "assistant": 45,
@@ -61,13 +61,13 @@
    "user": 354
   },
   "d6fe6c1b": {
-   "assistant": 7130,
-   "user": 1536
+   "assistant": 7714,
+   "user": 1683
   }
  },
  "totals": {
-  "assistant": 63142,
-  "user": 12986
+  "assistant": 65860,
+  "user": 13515
  },
  "where_clause": "m.has_text=1 AND m.is_sidechain=0 AND m.is_compact=0 AND m.is_meta=0 AND m.is_visible_only=0 AND f.project != '<own-project>'"
 }

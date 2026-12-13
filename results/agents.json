@@ -56,9 +56,9 @@
    "tracked": 0
   },
   "gpt-6.1-sol": {
-   "candidate_msgs": 15,
-   "coverage": 73.33333333333333,
-   "tracked": 11
+   "candidate_msgs": 19,
+   "coverage": 68.42105263157895,
+   "tracked": 13
   },
   "k3": {
    "candidate_msgs": 69,
@@ -93,12 +93,12 @@
   },
   "codex": {
    "frustration_ci": [
-    5.682100882751376,
-    8.185726401680105
+    5.571272731474342,
+    8.028174304986688
    ],
    "frustration_msgs": 107,
-   "frustration_rate": 6.828334396936822,
-   "user_msgs": 1567
+   "frustration_rate": 6.6958698372966206,
+   "user_msgs": 1598
   },
   "gemini": {
    "frustration_ci": [
@@ -460,6 +460,86 @@
   {
    "above_floor": false,
    "concession_ci": [
+    2.106105064767316,
+    5.457941654642716
+   ],
+   "concession_msgs": 16,
+   "concession_rate": 3.404255319148936,
+   "harness": "codex",
+   "harnesses": {
+    "codex": 470
+   },
+   "messages": 470,
+   "model": "gpt-6.1-sol",
+   "self_audit_msgs": 0,
+   "self_audit_rate": 0.0,
+   "tone": {
+    "correction": {
+     "ci": [
+      0.0,
+      24.25007574992425
+     ],
+     "k": 0,
+     "n": 12,
+     "rate": 0.0
+    },
+    "hot": {
+     "ci": [
+      4.840400437825558,
+      23.499375490890944
+     ],
+     "k": 5,
+     "n": 45,
+     "rate": 11.11111111111111
+    },
+    "neutral": {
+     "ci": [
+      1.49359105392702,
+      4.705790197848234
+     ],
+     "k": 11,
+     "n": 413,
+     "rate": 2.6634382566585955
+    }
+   },
+   "top_phrases": [
+    [
+     "i should have",
+     6
+    ],
+    [
+     "you're right",
+     5
+    ],
+    [
+     "i'm sorry",
+     2
+    ],
+    [
+     "i shouldn't have",
+     1
+    ],
+    [
+     "i misunderstood",
+     1
+    ],
+    [
+     "that was wrong",
+     1
+    ],
+    [
+     "i assumed",
+     1
+    ],
+    [
+     "i overcomplicated this",
+     1
+    ]
+   ]
+  },
+  {
+   "above_floor": false,
+   "concession_ci": [
     0.0,
     0.8427488847002994
    ],
@@ -494,86 +574,6 @@
     }
    },
    "top_phrases": []
-  },
-  {
-   "above_floor": false,
-   "concession_ci": [
-    2.0700940952404276,
-    5.718154458722768
-   ],
-   "concession_msgs": 14,
-   "concession_rate": 3.45679012345679,
-   "harness": "codex",
-   "harnesses": {
-    "codex": 405
-   },
-   "messages": 405,
-   "model": "gpt-6.1-sol",
-   "self_audit_msgs": 0,
-   "self_audit_rate": 0.0,
-   "tone": {
-    "correction": {
-     "ci": [
-      0.0,
-      24.25007574992425
-     ],
-     "k": 0,
-     "n": 12,
-     "rate": 0.0
-    },
-    "hot": {
-     "ci": [
-      4.840400437825558,
-      23.499375490890944
-     ],
-     "k": 5,
-     "n": 45,
-     "rate": 11.11111111111111
-    },
-    "neutral": {
-     "ci": [
-      1.3664453744810827,
-      4.841348132597101
-     ],
-     "k": 9,
-     "n": 348,
-     "rate": 2.586206896551724
-    }
-   },
-   "top_phrases": [
-    [
-     "you're right",
-     5
-    ],
-    [
-     "i should have",
-     4
-    ],
-    [
-     "i'm sorry",
-     2
-    ],
-    [
-     "i shouldn't have",
-     1
-    ],
-    [
-     "i misunderstood",
-     1
-    ],
-    [
-     "that was wrong",
-     1
-    ],
-    [
-     "i assumed",
-     1
-    ],
-    [
-     "i overcomplicated this",
-     1
-    ]
-   ]
   },
   {
    "above_floor": false,

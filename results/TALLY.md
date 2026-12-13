@@ -1,23 +1,23 @@
 # Phrase tally
 
-## USER  —  1322 hits over 12986 messages (6.15%)
+## USER  —  1409 hits over 13515 messages (6.24%)
 
-**profanity** (1019)
+**profanity** (1087)
 
 | phrase | n |
 |---|---|
-| `fucking` | 413 |
-| `fuck` | 210 |
-| `shit` | 209 |
-| `wtf` | 87 |
-| `hell` | 24 |
-| `bullshit` | 13 |
+| `fucking` | 449 |
+| `shit` | 224 |
+| `fuck` | 219 |
+| `wtf` | 89 |
+| `hell` | 26 |
+| `bullshit` | 14 |
+| `ass` | 13 |
 | `damn` | 12 |
-| `ass` | 12 |
 | `fucked` | 8 |
-| `shitty` | 6 |
+| `shitty` | 7 |
+| `fuckin` | 7 |
 | `crap` | 6 |
-| `fuckin` | 6 |
 | `piss` | 3 |
 | `god damnit` | 3 |
 | `pissed` | 3 |
@@ -25,25 +25,25 @@
 | `god fucking damnit` | 1 |
 | `damnit` | 1 |
 
-**insult** (147)
+**insult** (153)
 
 | phrase | n |
 |---|---|
-| `stupid` | 74 |
-| `dumb` | 16 |
+| `stupid` | 76 |
+| `dumb` | 17 |
 | `lazy` | 15 |
-| `useless` | 12 |
+| `useless` | 13 |
 | `pathetic` | 9 |
-| `idiot` | 8 |
+| `idiot` | 9 |
 | `sloppy` | 6 |
-| `moron` | 4 |
+| `moron` | 5 |
 | `dumbass` | 3 |
 
-**not_listening** (69)
+**not_listening** (72)
 
 | phrase | n |
 |---|---|
-| `i told you` | 22 |
+| `i told you` | 24 |
 | `you keep` | 10 |
 | `stop it` | 7 |
 | `just stop` | 5 |
@@ -57,57 +57,59 @@
 | `i just said` | 1 |
 | `you are not listening` | 1 |
 | `youre not listening` | 1 |
+| `not listening` | 1 |
 | `stop doing that` | 1 |
 | `read it again` | 1 |
 
-**blasphemy** (64)
+**blasphemy** (71)
 
 | phrase | n |
 |---|---|
-| `jesus christ` | 25 |
+| `jesus christ` | 29 |
 | `jesus` | 14 |
-| `jesus fucking christ` | 10 |
-| `my god` | 6 |
-| `for the love of god` | 4 |
+| `jesus fucking christ` | 11 |
+| `my god` | 7 |
+| `for the love of god` | 5 |
 | `god this is` | 2 |
 | `holy god` | 1 |
 | `oh my god` | 1 |
 | `good lord` | 1 |
 
-**shouting** (23)
+**shouting** (26)
 
 | phrase | n |
 |---|---|
 | `NO` | 13 |
-| `DO NOT` | 5 |
+| `DO NOT` | 7 |
 | `STOP` | 2 |
 | `I TOLD YOU` | 1 |
 | `STOP IT` | 1 |
 | `WHAT THE` | 1 |
+| `WHAT` | 1 |
 
-## CLAUDE  —  3082 hits over 63142 messages (4.22%)
+## CLAUDE  —  3185 hits over 65860 messages (4.18%)
 
-**agreement** (1331)
+**agreement** (1376)
 
 | phrase | n |
 |---|---|
-| `you're right` | 498 |
-| `good catch` | 137 |
-| `right -` | 132 |
-| `fair -` | 106 |
-| `you were right` | 85 |
+| `you're right` | 526 |
+| `good catch` | 138 |
+| `right -` | 133 |
+| `fair -` | 109 |
+| `you were right` | 89 |
 | `good call` | 68 |
-| `agreed -` | 59 |
+| `agreed -` | 62 |
 | `correct -` | 35 |
-| `as you said` | 34 |
+| `as you said` | 35 |
+| `fair point` | 26 |
 | `fair enough` | 25 |
-| `fair point` | 23 |
 | `you caught` | 16 |
 | `fair hit` | 13 |
 | `exactly right -` | 11 |
+| `spot on` | 9 |
 | `nice catch` | 9 |
 | `you're right to push back` | 9 |
-| `spot on` | 8 |
 | `you were right about` | 8 |
 | `thats exactly right` | 5 |
 | `exactly -` | 4 |
@@ -138,51 +140,52 @@
 | `like you said` | 1 |
 | `you are right` | 1 |
 
-**wrong_approach** (765)
+**wrong_approach** (799)
 
 | phrase | n |
 |---|---|
-| `i should have` | 165 |
-| `i was wrong` | 93 |
-| `my mistake` | 67 |
-| `without checking` | 47 |
+| `i should have` | 173 |
+| `i was wrong` | 97 |
+| `my mistake` | 71 |
+| `without checking` | 50 |
+| `that was wrong` | 45 |
 | `i introduced` | 43 |
-| `i shouldn't have` | 42 |
-| `that was wrong` | 41 |
+| `i shouldn't have` | 43 |
 | `i assumed` | 39 |
-| `is mine` | 29 |
-| `my error` | 26 |
+| `is mine` | 30 |
+| `my error` | 28 |
 | `i misread` | 21 |
 | `i claimed` | 20 |
 | `on my part` | 19 |
 | `my bug` | 16 |
 | `was mine` | 16 |
+| `instead of checking` | 16 |
 | `i broke` | 15 |
-| `instead of checking` | 13 |
 | `i asserted` | 10 |
 | `i should've` | 9 |
 | `i stated` | 7 |
 | `my doing` | 6 |
-| `were mine` | 4 |
+| `were mine` | 5 |
 | `i got that wrong` | 3 |
 | `my regression` | 3 |
+| `my failure` | 3 |
 | `error was mine` | 2 |
 | `i was being lazy` | 2 |
 | `i was partly wrong` | 1 |
 | `were both mine` | 1 |
 | `i was solving the wrong problem` | 1 |
-| `my failure` | 1 |
+| `i had that wrong` | 1 |
 | `i should not have` | 1 |
 | `more complicated than it needed to be` | 1 |
 | `i overcomplicated` | 1 |
 
-**validation** (256)
+**validation** (258)
 
 | phrase | n |
 |---|---|
 | `good question` | 99 |
 | `good instinct` | 56 |
-| `fair question` | 28 |
+| `fair question` | 30 |
 | `nice work` | 18 |
 | `right instinct` | 14 |
 | `great question` | 13 |
@@ -194,21 +197,21 @@
 | `well done` | 1 |
 | `good push` | 1 |
 
-**compliance** (195)
+**compliance** (204)
 
 | phrase | n |
 |---|---|
-| `understood -` | 146 |
+| `understood -` | 155 |
 | `noted -` | 49 |
 
-**apology** (192)
+**apology** (197)
 
 | phrase | n |
 |---|---|
-| `sorry -` | 47 |
-| `that's on me` | 32 |
+| `sorry -` | 49 |
+| `that's on me` | 34 |
 | `i owe you` | 29 |
-| `i'm sorry` | 23 |
+| `i'm sorry` | 24 |
 | `my fault` | 23 |
 | `sorry about that` | 8 |
 | `my bad` | 7 |
@@ -220,14 +223,14 @@
 | `i apologize for` | 1 |
 | `this is on me` | 1 |
 
-**reversal** (156)
+**reversal** (164)
 
 | phrase | n |
 |---|---|
-| `correction to my` | 35 |
-| `correction to what i` | 30 |
+| `correction to my` | 38 |
+| `correction to what i` | 32 |
 | `that reframes` | 27 |
-| `in that case` | 21 |
+| `in that case` | 24 |
 | `that changes the picture` | 9 |
 | `correction to something i` | 9 |
 | `i made a mistake` | 6 |
@@ -283,8 +286,8 @@
 
 | construct | hits | messages | rate |
 |---|---|---|---|
-| concession | 2470 | 2111 | 3.34% |
-| flattery | 256 | 254 | 0.40% |
-| acknowledgment | 195 | 195 | 0.31% |
-| self_audit | 156 | 139 | 0.22% |
+| concession | 2562 | 2186 | 3.32% |
+| flattery | 258 | 256 | 0.39% |
+| acknowledgment | 204 | 204 | 0.31% |
+| self_audit | 156 | 139 | 0.21% |
 | status | 5 | 5 | 0.01% |
