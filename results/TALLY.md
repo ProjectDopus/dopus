@@ -1,59 +1,60 @@
 # Phrase tally
 
-## USER  —  1409 hits over 13515 messages (6.24%)
+## USER  —  1504 hits over 14264 messages (6.33%)
 
-**profanity** (1087)
+**profanity** (1153)
 
 | phrase | n |
 |---|---|
-| `fucking` | 449 |
-| `shit` | 224 |
-| `fuck` | 219 |
-| `wtf` | 89 |
-| `hell` | 26 |
+| `fucking` | 481 |
+| `shit` | 245 |
+| `fuck` | 221 |
+| `wtf` | 92 |
+| `hell` | 28 |
+| `ass` | 14 |
 | `bullshit` | 14 |
-| `ass` | 13 |
 | `damn` | 12 |
 | `fucked` | 8 |
+| `crap` | 8 |
 | `shitty` | 7 |
 | `fuckin` | 7 |
-| `crap` | 6 |
+| `pissed` | 5 |
 | `piss` | 3 |
 | `god damnit` | 3 |
-| `pissed` | 3 |
 | `god damn` | 2 |
+| `crappy` | 1 |
 | `god fucking damnit` | 1 |
 | `damnit` | 1 |
 
-**insult** (153)
+**insult** (157)
 
 | phrase | n |
 |---|---|
-| `stupid` | 76 |
+| `stupid` | 78 |
 | `dumb` | 17 |
-| `lazy` | 15 |
-| `useless` | 13 |
+| `lazy` | 16 |
+| `useless` | 14 |
 | `pathetic` | 9 |
 | `idiot` | 9 |
 | `sloppy` | 6 |
 | `moron` | 5 |
 | `dumbass` | 3 |
 
-**not_listening** (72)
+**not_listening** (87)
 
 | phrase | n |
 |---|---|
-| `i told you` | 24 |
-| `you keep` | 10 |
+| `i told you` | 31 |
+| `you keep` | 14 |
 | `stop it` | 7 |
 | `just stop` | 5 |
 | `i already told you` | 4 |
+| `pay attention` | 4 |
 | `did you even look` | 4 |
-| `pay attention` | 3 |
+| `listen to me` | 4 |
 | `like i said` | 3 |
-| `listen to me` | 3 |
+| `did you even read` | 3 |
 | `how many times` | 2 |
-| `did you even read` | 1 |
 | `i just said` | 1 |
 | `you are not listening` | 1 |
 | `youre not listening` | 1 |
@@ -61,11 +62,11 @@
 | `stop doing that` | 1 |
 | `read it again` | 1 |
 
-**blasphemy** (71)
+**blasphemy** (72)
 
 | phrase | n |
 |---|---|
-| `jesus christ` | 29 |
+| `jesus christ` | 30 |
 | `jesus` | 14 |
 | `jesus fucking christ` | 11 |
 | `my god` | 7 |
@@ -75,39 +76,41 @@
 | `oh my god` | 1 |
 | `good lord` | 1 |
 
-**shouting** (26)
+**shouting** (35)
 
 | phrase | n |
 |---|---|
-| `NO` | 13 |
-| `DO NOT` | 7 |
+| `NO` | 14 |
+| `DO NOT` | 12 |
+| `I TOLD YOU` | 2 |
 | `STOP` | 2 |
-| `I TOLD YOU` | 1 |
 | `STOP IT` | 1 |
+| `LISTEN TO ME` | 1 |
+| `I SAID` | 1 |
 | `WHAT THE` | 1 |
 | `WHAT` | 1 |
 
-## CLAUDE  —  3185 hits over 65860 messages (4.18%)
+## CLAUDE  —  3329 hits over 69724 messages (4.13%)
 
-**agreement** (1376)
+**agreement** (1438)
 
 | phrase | n |
 |---|---|
-| `you're right` | 526 |
-| `good catch` | 138 |
-| `right -` | 133 |
-| `fair -` | 109 |
-| `you were right` | 89 |
-| `good call` | 68 |
-| `agreed -` | 62 |
+| `you're right` | 558 |
+| `good catch` | 139 |
+| `right -` | 138 |
+| `fair -` | 111 |
+| `you were right` | 93 |
+| `good call` | 69 |
+| `agreed -` | 69 |
+| `as you said` | 38 |
 | `correct -` | 35 |
-| `as you said` | 35 |
-| `fair point` | 26 |
+| `fair point` | 27 |
 | `fair enough` | 25 |
 | `you caught` | 16 |
+| `spot on` | 14 |
 | `fair hit` | 13 |
 | `exactly right -` | 11 |
-| `spot on` | 9 |
 | `nice catch` | 9 |
 | `you're right to push back` | 9 |
 | `you were right about` | 8 |
@@ -123,6 +126,7 @@
 | `that's a fair point` | 2 |
 | `youve got it exactly right` | 2 |
 | `fair complaint` | 2 |
+| `you are right` | 2 |
 | `fair callout` | 2 |
 | `fair catch` | 2 |
 | `fair criticism` | 2 |
@@ -138,29 +142,29 @@
 | `legitimate catch` | 1 |
 | `your instinct is exactly right` | 1 |
 | `like you said` | 1 |
-| `you are right` | 1 |
 
-**wrong_approach** (799)
+**wrong_approach** (847)
 
 | phrase | n |
 |---|---|
-| `i should have` | 173 |
-| `i was wrong` | 97 |
-| `my mistake` | 71 |
-| `without checking` | 50 |
-| `that was wrong` | 45 |
+| `i should have` | 184 |
+| `i was wrong` | 101 |
+| `my mistake` | 77 |
+| `without checking` | 56 |
+| `that was wrong` | 48 |
 | `i introduced` | 43 |
 | `i shouldn't have` | 43 |
 | `i assumed` | 39 |
-| `is mine` | 30 |
+| `is mine` | 31 |
 | `my error` | 28 |
-| `i misread` | 21 |
+| `i misread` | 22 |
 | `i claimed` | 20 |
 | `on my part` | 19 |
-| `my bug` | 16 |
+| `my bug` | 17 |
+| `my failure` | 17 |
+| `i broke` | 16 |
 | `was mine` | 16 |
 | `instead of checking` | 16 |
-| `i broke` | 15 |
 | `i asserted` | 10 |
 | `i should've` | 9 |
 | `i stated` | 7 |
@@ -168,7 +172,6 @@
 | `were mine` | 5 |
 | `i got that wrong` | 3 |
 | `my regression` | 3 |
-| `my failure` | 3 |
 | `error was mine` | 2 |
 | `i was being lazy` | 2 |
 | `i was partly wrong` | 1 |
@@ -197,23 +200,23 @@
 | `well done` | 1 |
 | `good push` | 1 |
 
-**compliance** (204)
+**compliance** (214)
 
 | phrase | n |
 |---|---|
-| `understood -` | 155 |
-| `noted -` | 49 |
+| `understood -` | 163 |
+| `noted -` | 51 |
 
-**apology** (197)
+**apology** (206)
 
 | phrase | n |
 |---|---|
-| `sorry -` | 49 |
-| `that's on me` | 34 |
+| `sorry -` | 52 |
+| `that's on me` | 35 |
 | `i owe you` | 29 |
-| `i'm sorry` | 24 |
-| `my fault` | 23 |
-| `sorry about that` | 8 |
+| `i'm sorry` | 26 |
+| `my fault` | 24 |
+| `sorry about that` | 10 |
 | `my bad` | 7 |
 | `one's on me` | 6 |
 | `that's my fault` | 5 |
@@ -223,18 +226,18 @@
 | `i apologize for` | 1 |
 | `this is on me` | 1 |
 
-**reversal** (164)
+**reversal** (175)
 
 | phrase | n |
 |---|---|
-| `correction to my` | 38 |
-| `correction to what i` | 32 |
+| `correction to my` | 40 |
+| `correction to what i` | 36 |
 | `that reframes` | 27 |
-| `in that case` | 24 |
+| `in that case` | 25 |
+| `correction to something i` | 11 |
 | `that changes the picture` | 9 |
-| `correction to something i` | 9 |
+| `that changes things` | 7 |
 | `i made a mistake` | 6 |
-| `that changes things` | 5 |
 | `changes the calculus` | 5 |
 | `different story` | 4 |
 | `that changes the calculus` | 3 |
@@ -258,20 +261,20 @@
 | `contradiction in my plan` | 3 |
 | `flaw in my plan` | 1 |
 
-**fabrication** (23)
+**fabrication** (25)
 
 | phrase | n |
 |---|---|
-| `i guessed` | 17 |
+| `i guessed` | 19 |
 | `i was guessing` | 4 |
 | `i made those up` | 1 |
 | `i made that up` | 1 |
 
-**recovery** (5)
+**recovery** (7)
 
 | phrase | n |
 |---|---|
-| `found the problem` | 3 |
+| `found the problem` | 5 |
 | `found the issue` | 1 |
 | `i see the issue now` | 1 |
 
@@ -286,8 +289,8 @@
 
 | construct | hits | messages | rate |
 |---|---|---|---|
-| concession | 2562 | 2186 | 3.32% |
-| flattery | 258 | 256 | 0.39% |
-| acknowledgment | 204 | 204 | 0.31% |
-| self_audit | 156 | 139 | 0.21% |
-| status | 5 | 5 | 0.01% |
+| concession | 2694 | 2300 | 3.30% |
+| flattery | 258 | 256 | 0.37% |
+| acknowledgment | 214 | 214 | 0.31% |
+| self_audit | 156 | 139 | 0.20% |
+| status | 7 | 7 | 0.01% |
