@@ -60,6 +60,11 @@
    "coverage": 68.42105263157895,
    "tracked": 13
   },
+  "gpt-6.3-astra": {
+   "candidate_msgs": 8,
+   "coverage": 100.0,
+   "tracked": 8
+  },
   "k3": {
    "candidate_msgs": 69,
    "coverage": 39.130434782608695,
@@ -93,12 +98,12 @@
   },
   "codex": {
    "frustration_ci": [
-    5.571272731474342,
-    8.028174304986688
+    6.009508700709065,
+    8.49076518621161
    ],
-   "frustration_msgs": 107,
-   "frustration_rate": 6.6958698372966206,
-   "user_msgs": 1598
+   "frustration_msgs": 119,
+   "frustration_rate": 7.1514423076923075,
+   "user_msgs": 1664
   },
   "gemini": {
    "frustration_ci": [
@@ -652,6 +657,86 @@
    "top_phrases": [
     [
      "on my part",
+     1
+    ]
+   ]
+  },
+  {
+   "above_floor": false,
+   "concession_ci": [
+    2.7030359950934217,
+    8.395324435345126
+   ],
+   "concession_msgs": 11,
+   "concession_rate": 4.8034934497816595,
+   "harness": "codex",
+   "harnesses": {
+    "codex": 229
+   },
+   "messages": 229,
+   "model": "gpt-6.3-astra",
+   "self_audit_msgs": 0,
+   "self_audit_rate": 0.0,
+   "tone": {
+    "correction": {
+     "ci": [
+      2.567895594897482,
+      51.313450331902985
+     ],
+     "k": 1,
+     "n": 7,
+     "rate": 14.285714285714286
+    },
+    "hot": {
+     "ci": [
+      2.5197373252564144,
+      19.427740017211292
+     ],
+     "k": 3,
+     "n": 41,
+     "rate": 7.317073170731708
+    },
+    "neutral": {
+     "ci": [
+      1.8857584065879003,
+      7.7666142194876135
+     ],
+     "k": 7,
+     "n": 181,
+     "rate": 3.867403314917127
+    }
+   },
+   "top_phrases": [
+    [
+     "i should have",
+     4
+    ],
+    [
+     "i'm sorry",
+     2
+    ],
+    [
+     "i was wrong",
+     1
+    ],
+    [
+     "i misunderstood",
+     1
+    ],
+    [
+     "on my part",
+     1
+    ],
+    [
+     "i assumed",
+     1
+    ],
+    [
+     "exactly -",
+     1
+    ],
+    [
+     "agreed -",
      1
     ]
    ]

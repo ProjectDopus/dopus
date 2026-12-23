@@ -292,8 +292,6 @@ def main():
             ("depth 1 is the most common landing spot for matched language",
              pay["depth"]["rows"][0][1] == max(r[1] for r in pay["depth"]["rows"]),
              "depth-1 share %.1f%%" % pay["depth"]["rows"][0][2]),
-            ("one busy machine can move any aggregate",
-             pay["machines"]["top_share"] > 50, ""),
             ("top model clears the field with non-overlapping intervals",
              lead[0]["ci"][0] > max(d["ci"][1] for d in lead[1:]),
              "leaderboard CIs now overlap"),

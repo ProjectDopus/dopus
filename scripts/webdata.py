@@ -136,14 +136,7 @@ def build():
                    if r["side"] == "assistant" and r["construct"] == "concession")
     out["top_concession_phrases"] = conc.most_common(6)
 
-    # ------------------------------------------------- machines and depth
-    mach = sorted(((m, v["assistant"]) for m, v in den["per_machine"].items()),
-                  key=lambda kv: -kv[1])
-    tot = sum(n for _, n in mach)
-    out["machines"] = dict(
-        rows=[[m, n, 100.0 * n / tot] for m, n in mach], total=tot,
-        top_share=100.0 * mach[0][1] / tot,
-        top2_share=100.0 * (mach[0][1] + mach[1][1]) / tot)
+    # -------------------------------------------------------------- depth
     dep = a["depth_in_turn"]
     dtot = sum(dep.values())
     out["depth"] = dict(

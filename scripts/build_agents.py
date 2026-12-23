@@ -26,10 +26,12 @@ basename so no path can reach a published aggregate.
 
 import glob
 import hashlib
+import io
 import json
 import os
 import re
 import sqlite3
+import subprocess
 import sys
 from datetime import datetime, timezone
 
@@ -124,13 +126,28 @@ def text_of(content):
     return ""
 
 
+def lines(path):
+    """Text lines of a transcript, plain or zstd. Codex compresses finished
+    sessions in place (.jsonl -> .jsonl.zst, first seen 2026-12); the lines
+    are the same. A failed decode raises, so a short read cannot pass for a
+    quiet month."""
+    if not path.endswith(".zst"):
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            yield from fh
+        return
+    p = subprocess.Popen(["zstd", "-dcq", path], stdout=subprocess.PIPE)
+    with io.TextIOWrapper(p.stdout, encoding="utf-8", errors="replace") as fh:
+        yield from fh
+    if p.wait():
+        raise RuntimeError("zstd exited %d" % p.returncode)
+
+
 def jl(path):
-    with open(path, encoding="utf-8", errors="replace") as fh:
-        for i, ln in enumerate(fh, 1):
-            try:
-                yield i, json.loads(ln)
-            except Exception:
-                continue
+    for i, ln in enumerate(lines(path), 1):
+        try:
+            yield i, json.loads(ln)
+        except Exception:
+            continue
 
 
 # ------------------------------------------------------------------ adapters
@@ -237,15 +254,19 @@ def main():
     db = sqlite3.connect(DB)
     db.executescript(SCHEMA)
     mid = S.machine_id()
-    totals = {}
+    totals, unread = {}, 0
     for harness, pattern, adapter in SOURCES:
-        files = sorted(set(glob.glob(pattern, recursive=True)))
+        plain = set(glob.glob(pattern, recursive=True))
+        # a session caught mid-compression exists in both forms: read it once
+        packed = {f for f in glob.glob(pattern + ".zst", recursive=True) if f[:-4] not in plain}
+        files = sorted(plain | packed)
         n_msgs = 0
         for f in files:
             try:
                 session, project, entries = adapter(f)
             except Exception as exc:
                 print("  %-10s skip %s: %s" % (harness, f.replace(HOME, "~")[:60], exc))
+                unread += 1
                 continue
             if not entries:
                 continue
@@ -279,6 +300,8 @@ def main():
     for m, h, n in db.execute("""SELECT model, harness, COUNT(*) FROM messages WHERE side='assistant' AND has_text=1
                                  GROUP BY 1,2 ORDER BY 3 DESC LIMIT 20"""):
         print("  %-36s %-10s %5d" % (m, h, n))
+    if unread:
+        sys.exit("\n%d transcript(s) could not be read: agents.sqlite is short, do not use it" % unread)
 
 
 if __name__ == "__main__":
